@@ -9,7 +9,7 @@ Asztali vágólapkezelő alkalmazás Pythonban. A program másodpercenként figy
 
 Modulok és függvények
 ---------------------
-
+ 
 Saját modul (gl_clipboard.py):
 - add_to_history() - szöveg és időbélyeg mentése a listába
 - remove_from_history() - elem törlése index alapján
